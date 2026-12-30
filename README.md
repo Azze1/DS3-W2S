@@ -34,3 +34,5 @@ Relevant IDA functions:
 - `sub_14004BA40` — builds the perspective matrix `P` from FOV, aspect, near and far. This is where the DS3-specific row with `w = z` comes from.
 - `sub_1406C6170` — reads the camera params holder (`CamWorld`, FOV, aspect, near, far) and prepares the view matrix before calling the projection routine.
 - `sub_1406C73B0` — takes a world point, multiplies it by `View * P`, rejects `clip.w <= 0`, and converts the remaining coordinates to screen pixels.
+
+![lol](GASDASD.png)
